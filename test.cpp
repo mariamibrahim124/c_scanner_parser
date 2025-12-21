@@ -6,7 +6,7 @@ int main() {
            a block
            comment */
         x = x-3;
-    } else {
+    } else{ 
         y = 3.1; // Another comment
     }
     return 0;
